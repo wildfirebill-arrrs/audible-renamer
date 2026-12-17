@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audible-renamer"
+version = "0.1.0"
+description = "Bulk-rename audiobook files and folders using metadata from your Audible library."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+keywords = [
+    "audiobooks",
+    "audible",
+    "metadata",
+    "renamer",
+    "nfo",
+    "mutagen",
+    "pyside6",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: MacOS X",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "audible>=0.8",
+    "mutagen>=1.47",
+    "PySide6>=6.7",
+]
+
+# Uncomment and set once the repository is published:
+# [project.urls]
+# Homepage = "https://github.com/<owner>/audible-renamer"
+# Issues = "https://github.com/<owner>/audible-renamer/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.gui-scripts]
+audible-renamer = "audible_renamer.gui.main:main"
+
+[tool.setuptools.packages.find]
+include = ["audible_renamer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
