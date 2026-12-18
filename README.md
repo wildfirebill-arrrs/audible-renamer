@@ -4,12 +4,18 @@
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-A desktop app that bulk-renames audiobook files **and their containing folders**
-using metadata from your Audible library, and writes richer metadata into the
-files themselves.
+A desktop **audiobook organizer** for Windows, macOS and Linux: it bulk-renames
+audiobook files **and their containing folders**, writes richer metadata into
+`.m4b`, `.mp3` and `.flac` files, generates NFO sidecars and keeps cue sheets and
+cover images in sync – using metadata from your Audible library or from free
+community audiobook databases.
 
 Built on [mkb79/Audible](https://github.com/mkb79/Audible) for the Audible API,
 [mutagen](https://mutagen.readthedocs.io/) for audio tags and PySide6 for the GUI.
+
+**Contents:** [Features](#features) · [Setup](#setup) · [Run](#run) ·
+[How to use](#how-to-use) · [Metadata sources](#metadata-sources) ·
+[FAQ](#faq) · [Development](#development)
 
 ## Features
 
@@ -259,6 +265,32 @@ Explicit books are also tagged with iTunes advisory metadata (`rtng` /
 - `%APPDATA%\AudibleRenamer\settings.json` – UI settings
 
 On macOS/Linux these live under the standard application-support locations.
+
+## FAQ
+
+**Which audio formats are supported?** `.m4b`, `.m4a`, `.mp3`, `.flac`, `.ogg`
+and `.opus` are tagged directly; other audio files that can be read are still
+renamed.
+
+**Can it rename the containing folder too?** Yes. Folder names have their own
+template, and a loose audiobook sitting in the library root gets a folder
+created and is moved into it.
+
+**Do I need an Audible subscription?** No. Your Audible library is only used as
+a metadata source – the app also works offline from embedded tags and can match
+books through free databases and catalogs.
+
+**Can it fix the metadata inside my files?** Yes – title, subtitle, author,
+narrator, series and position, year, genre, publisher, language, description
+and ASIN are written into the files, and cover art can be embedded.
+
+**Is it safe to run on my whole collection?** Every batch is journaled and can
+be undone with one click (*Undo last batch*), and conflicts are skipped by
+default rather than overwritten.
+
+**Where are my credentials stored?** Locally, under your per-user application
+data folder (`auth.json` for the Audible device registration, `settings.json`
+for API keys) – never in the repository.
 
 ## Notes and limitations
 
