@@ -1,5 +1,6 @@
 # Audible Renamer
 
+[![CI](https://github.com/wildfirebill-arrrs/audible-renamer/actions/workflows/ci.yml/badge.svg)](https://github.com/wildfirebill-arrrs/audible-renamer/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-green)

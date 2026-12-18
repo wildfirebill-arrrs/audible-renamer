@@ -37,10 +37,10 @@ dependencies = [
     "PySide6>=6.7",
 ]
 
-# Uncomment and set once the repository is published:
-# [project.urls]
-# Homepage = "https://github.com/<owner>/audible-renamer"
-# Issues = "https://github.com/<owner>/audible-renamer/issues"
+[project.urls]
+Homepage = "https://github.com/wildfirebill-arrrs/audible-renamer"
+Issues = "https://github.com/wildfirebill-arrrs/audible-renamer/issues"
+Changelog = "https://github.com/wildfirebill-arrrs/audible-renamer/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
